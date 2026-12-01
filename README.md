@@ -1,4 +1,5 @@
 #  AI Tutor Chat Desktop App
+#add new line
 
 A cross-platform AI-powered tutoring assistant built with Electron, React, and Firebase, featuring secure authentication and local AI processing for enhanced privacy and performance.
 
